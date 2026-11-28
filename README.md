@@ -16,9 +16,12 @@ By **Humans**, for **Humans**.
 
 ----
 
-> [!CAUTION]
+> [!NOTE]
 > This library is going through a significant refactor.
-See [the roadmap](#roadmap) below for details.
+> See [the roadmap](#roadmap) below for details.
+
+> [!WARNING]
+> If you're viewing this repository via GitHub, please check [here](https://git.solemnwarning.net/QuartermindGames/qmfw) or via [Codeberg](https://codeberg.org/QuartermindGames/qmfw) for the latest revision!
 
 A collection of relatively small utility libraries written in C23 that can be used as the foundation for various applications, though probably more oriented towards games.
 Includes APIs for dealing with images, graphics, IO and much more.
