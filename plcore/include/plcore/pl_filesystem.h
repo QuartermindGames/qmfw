@@ -363,7 +363,7 @@ const char *PlGetPathForAlias( const char *alias );
 // TODO: move these under an entirely new module...
 /////////////////////////////////////////////////////////////////////////////////////
 
-char *hei_fs_get_temp_path( char *dst, size_t dstSize );
+char *qm_fs_get_temp_path( char *dst, size_t dstSize );
 
 #endif
 

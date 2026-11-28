@@ -46,7 +46,7 @@ static void *OpenRarFile( QmFsFile *file, QmFsPackageFile *index ) {
 		}
 
 		PLPath dir;
-		if ( hei_fs_get_temp_path( dir, sizeof( dir ) ) == nullptr ) {
+		if ( qm_fs_get_temp_path( dir, sizeof( dir ) ) == nullptr ) {
 			break;
 		}
 

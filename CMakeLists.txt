@@ -24,7 +24,10 @@ SOFTWARE.
 
 cmake_minimum_required(VERSION 3.16)
 
-project(PlatformLibrary)
+project(qmfw
+        LANGUAGES C CXX
+        HOMEPAGE_URL
+        DESCRIPTION "Software framework for games.")
 
 option(PL_BUILD_PLUGINS "Build plugins" ON)
 option(PL_BUILD_EXAMPLES "Build example projects" ON)

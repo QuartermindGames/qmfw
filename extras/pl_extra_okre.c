@@ -245,9 +245,9 @@ PLImage *PlParseOkreTexture( PLFile *file ) {
 	} else {// DXT1/DXT5
 		uint8_t *dbuf = QM_OS_MEMORY_NEW_( uint8_t, header.width * header.height * 4 );
 		if ( header.format == 0 ) {
-			PlBlockDecompressImageDXT1( header.width, header.height, buf, dbuf );
+			qm_image_compression_decompress_dxt1( header.width, header.height, buf, dbuf );
 		} else {
-			PlBlockDecompressImageDXT5( header.width, header.height, buf, dbuf );
+			qm_image_compression_decompress_dxt5( header.width, header.height, buf, dbuf );
 		}
 		image = PlCreateImage( dbuf, header.width, header.height, 0, PL_COLOURFORMAT_RGBA, PL_IMAGEFORMAT_RGBA8 );
 		qm_os_memory_free( dbuf );
